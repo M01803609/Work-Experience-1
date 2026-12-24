@@ -2,13 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Calico Media | Growth planning for local businesses</title>
   <meta name="description" content="Calico helps local businesses grow their customer base with specific, measurable, realistic goals and a rapid growth plan you can run every week.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script>
+    function openMenu() {
+      document.body.classList.add("menu--open");
+    }
+  
+    function closeMenu() {
+      document.body.classList.remove("menu--open");
+    }
+  </script>
 </head>
 <body>
   <header class="site-header site-header--home">
@@ -24,12 +33,38 @@
           <li><a class="btn" href="contact.html">Book a demo</a></li>
         </ul>
       </nav>
+      <button class="btn__menu" onclick="openMenu()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn__menu--svg">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="menu">
+      <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="light___StyledCloseIcon-lj69nl-14 fASujC">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="menu__links">
+        <a href="#playbook" class="menu__link" onclick="closeMenu()">Growth playbook</a>
+        <a href="features.html" class="menu__link" onclick="closeMenu()">Features</a>
+        <a href="pricing.html" class="menu__link" onclick="closeMenu()">Pricing</a>
+        <a href="about.html" class="menu__link" onclick="closeMenu()">About</a>
+        <a href="contact.html" class="menu__link" onclick="closeMenu()">Contact</a>
+        <a href="contact.html" class="menu__link menu__link--primary" onclick="closeMenu()">Book a demo</a>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-inner">
+        <div class="hero-media">
+          <img class="hero-image" src="images/hero-weekly-plan.jpg" alt="A business owner at her desk with a laptop and an open planner">
+        </div>
         <div class="hero-text">
           <span class="eyebrow">Growth planning for local businesses</span>
           <h1>Grow your customer base with goals you can actually hit.</h1>
@@ -38,9 +73,6 @@
             <a class="btn" href="contact.html">Book a demo</a>
             <a class="btn btn--ghost" href="features.html">See how it works</a>
           </div>
-        </div>
-        <div class="hero-media">
-          <img class="hero-image" src="images/hero-weekly-plan.jpg" alt="A business owner at her desk with a laptop and an open planner">
         </div>
       </div>
     </section>

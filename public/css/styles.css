@@ -337,7 +337,9 @@ img {
   display: flex;
   align-items: center;
   gap: 56px;
-  flex-direction: column;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .hero-text {
@@ -356,8 +358,7 @@ img {
 }
 
 .hero-media {
-  width: 100%;
-  flex-shrink: 0;
+  width: 600px;
 }
 
 .hero-image {

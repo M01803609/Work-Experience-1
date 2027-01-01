@@ -894,11 +894,6 @@ img {
     order: 0;
   }
 
-  .playbook-grid {
-    display: flex;
-    flex-direction: column;
-  }
-
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
   }

@@ -24,7 +24,7 @@ form.addEventListener('submit', async (event) => {
   if (honeypotTriggered || submissionTooFast) {
     form.reset();
 
-    statusEl.textContent = "Thanks, we'll be in touch within one business day1.";
+    statusEl.textContent = "Thanks, we'll be in touch within one business day.";
     statusEl.classList.add('form-status--success');
 
     button.disabled = false;

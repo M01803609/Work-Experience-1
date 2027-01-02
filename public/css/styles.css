@@ -137,6 +137,16 @@ img {
   background: rgba(255, 255, 255, 0.1);
 }
 
+.special {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+}
+
 /* Header */
 
 .site-header {
